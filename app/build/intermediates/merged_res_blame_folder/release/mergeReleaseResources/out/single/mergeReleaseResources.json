@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.camararemota.app-release-40:/xml_preferences.xml.flat",
+        "source": "com.camararemota.app-main-41:/xml/preferences.xml"
+    },
+    {
+        "merged": "com.camararemota.app-release-40:/layout_activity_main.xml.flat",
+        "source": "com.camararemota.app-main-41:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.camararemota.app-release-40:/layout_activity_stream.xml.flat",
+        "source": "com.camararemota.app-main-41:/layout/activity_stream.xml"
+    },
+    {
+        "merged": "com.camararemota.app-release-40:/xml_data_extraction_rules.xml.flat",
+        "source": "com.camararemota.app-main-41:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.camararemota.app-release-40:/layout_activity_diagnostic.xml.flat",
+        "source": "com.camararemota.app-main-41:/layout/activity_diagnostic.xml"
+    },
+    {
+        "merged": "com.camararemota.app-release-40:/xml_backup_rules.xml.flat",
+        "source": "com.camararemota.app-main-41:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.camararemota.app-release-40:/layout_activity_settings.xml.flat",
+        "source": "com.camararemota.app-main-41:/layout/activity_settings.xml"
+    }
+]

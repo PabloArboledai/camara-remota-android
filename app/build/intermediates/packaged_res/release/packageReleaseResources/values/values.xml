@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="quality_entries">
+        <item>Alta (1080p)</item>
+        <item>Media (720p) — recomendada</item>
+        <item>Baja (480p) — ahorra datos</item>
+    </string-array>
+    <string-array name="quality_values">
+        <item>1080</item>
+        <item>720</item>
+        <item>480</item>
+    </string-array>
+    <color name="accent">#00897B</color>
+    <color name="amber">#EF6C00</color>
+    <color name="bg_dark">#0E1116</color>
+    <color name="green">#2E7D32</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="red">#C62828</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Cámara Remota</string>
+    <string name="btn_connect">Conectar</string>
+    <string name="btn_diagnostic">Diagnóstico y permisos</string>
+    <string name="btn_settings">Configuración</string>
+    <string name="btn_stop">Detener</string>
+    <string name="role_client">CLIENTE (este celular tiene la cámara dañada)</string>
+    <string name="role_server">SERVIDOR (este celular tiene la cámara buena)</string>
+    <string name="room_hint">Código de emparejamiento (igual en ambos celulares)</string>
+    <string name="status_connected">Conectado</string>
+    <string name="status_connecting">Conectando…</string>
+    <string name="status_failed">Conexión perdida, reintentando…</string>
+    <string name="status_idle">Listo para conectar</string>
+    <string name="status_waiting">Esperando al otro celular…</string>
+    <string name="title_diagnostic">Diagnóstico del sistema</string>
+    <string name="title_settings">Configuración</string>
+    <style name="Theme.CamaraRemota" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#1565C0</item>
+        <item name="colorPrimaryVariant">#0D47A1</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#00897B</item>
+        <item name="android:statusBarColor">#0D47A1</item>
+    </style>
+    <style name="Theme.CamaraRemota.Settings" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">#1565C0</item>
+    </style>
+</resources>

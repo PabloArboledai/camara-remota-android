@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.camararemota.app-mergeReleaseResources-39:/layout/activity_main.xml",
+        "source": "com.camararemota.app-main-41:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.camararemota.app-mergeReleaseResources-39:/layout/activity_stream.xml",
+        "source": "com.camararemota.app-main-41:/layout/activity_stream.xml"
+    },
+    {
+        "merged": "com.camararemota.app-mergeReleaseResources-39:/layout/activity_settings.xml",
+        "source": "com.camararemota.app-main-41:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.camararemota.app-mergeReleaseResources-39:/layout/activity_diagnostic.xml",
+        "source": "com.camararemota.app-main-41:/layout/activity_diagnostic.xml"
+    }
+]

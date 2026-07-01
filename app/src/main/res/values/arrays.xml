@@ -1,0 +1,12 @@
+<resources>
+    <string-array name="quality_entries">
+        <item>Alta (1080p)</item>
+        <item>Media (720p) — recomendada</item>
+        <item>Baja (480p) — ahorra datos</item>
+    </string-array>
+    <string-array name="quality_values">
+        <item>1080</item>
+        <item>720</item>
+        <item>480</item>
+    </string-array>
+</resources>
